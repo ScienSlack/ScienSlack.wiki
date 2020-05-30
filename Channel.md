@@ -19,9 +19,9 @@
 
 
 ## 物理系
-`#condmat`: 物性物理学・統計物理学及びそれに関連する数理・現象についての談義や情報交換
-`#peskin`: Peskin and Schroeder, An Introduction To Quantum Field Theory
-`#physics`: 物理学全般に関する情報交換や雑談など
+* `#condmat`: 物性物理学・統計物理学及びそれに関連する数理・現象についての談義や情報交換
+* `#peskin`: Peskin and Schroeder, An Introduction To Quantum Field Theory
+* `#physics`: 物理学全般に関する情報交換や雑談など
 
 
 ## 情報系
